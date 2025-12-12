@@ -1,0 +1,19 @@
+{
+  "name": "typescript-enums-peliculas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ejercicio con TypeScript para enumerar géneros y países y mostrarlos en el navegador.",
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -w -p ."
+  },
+  "devDependencies": {
+    "docx": "^9.5.1",
+    "typescript": "^5.9.3"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

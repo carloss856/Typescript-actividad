@@ -1,0 +1,19 @@
+{
+  // Configuración ajustada para navegador
+  "compilerOptions": {
+    "rootDir": "./",
+    "outDir": "./dist",
+
+    // Entorno del navegador con módulos ES
+    "module": "esnext",
+    "target": "es2017",
+    "lib": ["ES2017", "DOM"],
+
+    // Opciones recomendadas
+    "strict": true,
+    "skipLibCheck": true,
+    "sourceMap": true
+  },
+  "include": ["app.ts", "index.html"],
+  "exclude": ["node_modules", "dist"]
+}

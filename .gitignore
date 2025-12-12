@@ -1,0 +1,6 @@
+# Dependencias y artefactos de build
+node_modules/
+dist/
+# Mapas de fuente y archivos de declaración si no se desean
+*.map
+*.d.ts
